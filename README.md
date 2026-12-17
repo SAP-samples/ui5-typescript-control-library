@@ -39,8 +39,10 @@ This is an example UI5 control library, implemented in TypeScript, including tes
 ```sh
 git clone https://github.com/SAP-samples/ui5-typescript-control-library.git
 cd ui5-typescript-control-library
-npm i
+npm ci
 ```
+
+`npm ci` installs exactly the dependency versions (and integrity hashes) pinned in the committed `package-lock.json`. Use `npm install` only when you intend to change dependencies, and commit the updated lockfile.
 
 ## Usage
 
